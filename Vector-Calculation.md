@@ -8,7 +8,7 @@ Vector3d vector1(2.0f, 3.0f, 1.0f);
 Vector3d vector2(1.0f, 2.0f, 0.0f);
 ```
 
-## Print out a Vector
+## Output a Vector
 ```c++
 cout << vector1 << endl;
 ```
