@@ -66,3 +66,11 @@ float magnitude = vector1.magnitude();
 ```c++
 vector1.normalize();
 ```
+
+## Vector Rotation
+```c++
+Vector3d v(0,1,0);
+Vector3d axis(1,0,0;
+
+Vector3d rotatedVector = v.rotateVectorAboutAgleAndAxis(90, axis);
+```
